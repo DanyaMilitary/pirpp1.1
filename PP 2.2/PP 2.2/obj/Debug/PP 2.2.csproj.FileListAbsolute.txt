@@ -1,0 +1,10 @@
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\bin\Debug\PP 2.2.exe.config
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\bin\Debug\PP 2.2.exe
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\bin\Debug\PP 2.2.pdb
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP 2.2.csproj.AssemblyReference.cache
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP_2._2.Form1.resources
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP_2._2.Properties.Resources.resources
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP 2.2.csproj.GenerateResource.cache
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP 2.2.csproj.CoreCompileInputs.cache
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP 2.2.exe
+C:\Users\youne\source\repos\PP 2.2\PP 2.2\obj\Debug\PP 2.2.pdb
